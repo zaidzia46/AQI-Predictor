@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-01T21:40:27.558466+00:00",
+  "trained_at": "2026-12-03T02:46:12.553441+00:00",
   "model_type": "per-horizon model selection (RandomForest vs XGBoost via TimeSeriesSplit CV)",
   "targets": [
     "target_aqi_day1",
