@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-06T12:17:59.540684+00:00",
+  "trained_at": "2026-12-07T13:57:28.685310+00:00",
   "model_type": "per-horizon model selection (RandomForest vs XGBoost via TimeSeriesSplit CV)",
   "targets": [
     "target_aqi_day1",
@@ -45,31 +45,31 @@
     "temperature_roll_7d",
     "humidity_roll_7d"
   ],
-  "n_train_rows": 1252,
+  "n_train_rows": 1253,
   "n_test_rows": 314,
   "train_date_range": [
     "2022-08-20 00:00:00+00:00",
-    "2026-01-22 00:00:00+00:00"
+    "2026-01-23 00:00:00+00:00"
   ],
   "test_date_range": [
-    "2026-01-23 00:00:00+00:00",
-    "2026-12-03 00:00:00+00:00"
+    "2026-01-24 00:00:00+00:00",
+    "2026-12-04 00:00:00+00:00"
   ],
   "metrics": {
     "target_aqi_day1": {
-      "mae": 17.261,
-      "rmse": 26.778,
-      "r2": 0.5184
+      "mae": 17.136,
+      "rmse": 26.455,
+      "r2": 0.5235
     },
     "target_aqi_day2": {
-      "mae": 20.486,
-      "rmse": 29.275,
-      "r2": 0.4164
+      "mae": 20.558,
+      "rmse": 29.299,
+      "r2": 0.4152
     },
     "target_aqi_day3": {
-      "mae": 21.997,
-      "rmse": 30.351,
-      "r2": 0.3723
+      "mae": 22.775,
+      "rmse": 31.109,
+      "r2": 0.3428
     }
   },
   "model_selection": {
@@ -81,7 +81,7 @@
         "max_features": 0.5,
         "max_depth": 5
       },
-      "cv_r2": 0.5882
+      "cv_r2": 0.5843
     },
     "target_aqi_day2": {
       "algorithm": "RandomForest",
@@ -91,168 +91,168 @@
         "max_features": "sqrt",
         "max_depth": null
       },
-      "cv_r2": 0.3306
+      "cv_r2": 0.3207
     },
     "target_aqi_day3": {
       "algorithm": "RandomForest",
       "params": {
-        "n_estimators": 200,
-        "min_samples_leaf": 15,
-        "max_features": 0.7,
-        "max_depth": 5
+        "n_estimators": 300,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "max_depth": 8
       },
-      "cv_r2": 0.2411
+      "cv_r2": 0.2222
     }
   },
   "shap_importance": {
     "target_aqi_day1": [
       {
         "feature": "pm25",
-        "importance": 12.324
+        "importance": 13.247
       },
       {
         "feature": "aqi",
-        "importance": 7.003
+        "importance": 7.591
       },
       {
         "feature": "pm25_rolling_mean_3d",
-        "importance": 2.485
+        "importance": 2.459
       },
       {
         "feature": "co",
-        "importance": 0.959
+        "importance": 1.03
       },
       {
         "feature": "aqi_rolling_mean_3d",
-        "importance": 0.928
-      },
-      {
-        "feature": "clouds",
-        "importance": 0.755
+        "importance": 0.867
       },
       {
         "feature": "so2",
-        "importance": 0.72
+        "importance": 0.799
+      },
+      {
+        "feature": "clouds",
+        "importance": 0.769
       },
       {
         "feature": "pm10",
-        "importance": 0.534
+        "importance": 0.679
       },
       {
         "feature": "pm25_rolling_mean_7d",
-        "importance": 0.532
+        "importance": 0.51
       },
       {
         "feature": "aqi_rolling_mean_14d",
-        "importance": 0.489
+        "importance": 0.469
       },
       {
         "feature": "pm25_rolling_mean_14d",
-        "importance": 0.488
+        "importance": 0.463
       },
       {
-        "feature": "aqi_rolling_mean_7d",
-        "importance": 0.482
+        "feature": "aqi_change_rate",
+        "importance": 0.447
       }
     ],
     "target_aqi_day2": [
       {
         "feature": "pm25",
-        "importance": 3.992
+        "importance": 4.092
       },
       {
         "feature": "aqi",
-        "importance": 2.878
+        "importance": 3.03
       },
       {
         "feature": "pm25_rolling_mean_7d",
-        "importance": 2.829
+        "importance": 2.864
       },
       {
         "feature": "pm25_rolling_mean_14d",
-        "importance": 2.668
+        "importance": 2.674
       },
       {
         "feature": "pm25_rolling_mean_3d",
-        "importance": 2.324
+        "importance": 2.361
       },
       {
         "feature": "aqi_rolling_mean_3d",
-        "importance": 1.579
+        "importance": 1.6
       },
       {
         "feature": "pm25_lag_1d",
-        "importance": 1.561
+        "importance": 1.589
       },
       {
         "feature": "aqi_rolling_mean_14d",
-        "importance": 1.538
+        "importance": 1.542
       },
       {
         "feature": "aqi_rolling_mean_7d",
-        "importance": 1.51
+        "importance": 1.524
       },
       {
         "feature": "doy_cos",
-        "importance": 1.218
+        "importance": 1.225
       },
       {
         "feature": "clouds",
-        "importance": 1.046
+        "importance": 1.084
       },
       {
         "feature": "co",
-        "importance": 1.026
+        "importance": 1.061
       }
     ],
     "target_aqi_day3": [
       {
         "feature": "pm25_rolling_mean_14d",
-        "importance": 7.498
+        "importance": 3.792
       },
       {
         "feature": "pm25",
-        "importance": 6.316
-      },
-      {
-        "feature": "doy_cos",
-        "importance": 3.556
-      },
-      {
-        "feature": "pm25_rolling_mean_7d",
-        "importance": 3.019
-      },
-      {
-        "feature": "pm25_rolling_mean_3d",
-        "importance": 2.206
-      },
-      {
-        "feature": "aqi_rolling_mean_14d",
-        "importance": 1.793
+        "importance": 3.588
       },
       {
         "feature": "aqi",
-        "importance": 1.604
+        "importance": 3.347
+      },
+      {
+        "feature": "pm25_rolling_mean_7d",
+        "importance": 2.726
+      },
+      {
+        "feature": "doy_cos",
+        "importance": 2.052
+      },
+      {
+        "feature": "aqi_rolling_mean_14d",
+        "importance": 1.953
+      },
+      {
+        "feature": "pm25_rolling_mean_3d",
+        "importance": 1.92
       },
       {
         "feature": "doy_sin",
-        "importance": 1.468
+        "importance": 1.497
       },
       {
-        "feature": "wind_speed_roll_7d",
-        "importance": 1.347
+        "feature": "aqi_rolling_mean_3d",
+        "importance": 1.481
       },
       {
-        "feature": "clouds",
-        "importance": 1.163
+        "feature": "aqi_rolling_mean_7d",
+        "importance": 1.288
       },
       {
-        "feature": "pressure",
-        "importance": 0.822
+        "feature": "pressure_roll_3d",
+        "importance": 1.241
       },
       {
-        "feature": "pm10",
-        "importance": 0.804
+        "feature": "month",
+        "importance": 1.031
       }
     ]
   }
