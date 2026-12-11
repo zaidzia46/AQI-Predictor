@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-10T18:40:07.519790+00:00",
+  "trained_at": "2026-12-11T19:56:46.494303+00:00",
   "model_type": "per-horizon model selection (RandomForest vs XGBoost via TimeSeriesSplit CV)",
   "targets": [
     "target_aqi_day1",
@@ -46,30 +46,30 @@
     "humidity_roll_7d"
   ],
   "n_train_rows": 1256,
-  "n_test_rows": 314,
+  "n_test_rows": 315,
   "train_date_range": [
     "2022-08-20 00:00:00+00:00",
     "2026-01-26 00:00:00+00:00"
   ],
   "test_date_range": [
     "2026-01-27 00:00:00+00:00",
-    "2026-12-07 00:00:00+00:00"
+    "2026-12-08 00:00:00+00:00"
   ],
   "metrics": {
     "target_aqi_day1": {
-      "mae": 17.015,
-      "rmse": 26.391,
-      "r2": 0.5244
+      "mae": 16.966,
+      "rmse": 26.349,
+      "r2": 0.5245
     },
     "target_aqi_day2": {
       "mae": 20.544,
-      "rmse": 29.305,
-      "r2": 0.4129
+      "rmse": 29.281,
+      "r2": 0.412
     },
     "target_aqi_day3": {
-      "mae": 22.085,
-      "rmse": 30.357,
-      "r2": 0.3697
+      "mae": 22.03,
+      "rmse": 30.31,
+      "r2": 0.3704
     }
   },
   "model_selection": {
