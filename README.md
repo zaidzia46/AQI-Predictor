@@ -4,7 +4,7 @@ A machine learning-based system for forecasting **Lahore's Air Quality Index (AQ
 
 The project combines automated data collection, data processing, feature engineering, a feature store, machine learning, model evaluation, explainability, and an interactive Streamlit dashboard into a complete end-to-end forecasting pipeline.
 
-## 🚀 Live Dashboard
+## Live Dashboard
 
 **Live Streamlit Dashboard:**
 [Streamlit](https://aqi-predictor-lahore.streamlit.app/)
@@ -22,7 +22,7 @@ The dashboard provides:
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Air pollution is a major environmental problem in Lahore, particularly during periods of unfavorable weather and increased pollutant concentration.
 
@@ -38,7 +38,7 @@ The complete workflow is automated so that new data can continuously enter the s
 
 ---
 
-# 🏗️ System Architecture
+# System Architecture
 
 The overall workflow can be summarized as:
 
@@ -93,7 +93,7 @@ Streamlit Dashboard
 
 ---
 
-# 📊 Data
+# Data
 
 The project uses air quality and weather data from **Open-Meteo** for Lahore.
 
@@ -122,7 +122,7 @@ Daily pollutant and weather values are calculated from the hourly observations, 
 
 ---
 
-# 🧹 Data Cleaning
+# Data Cleaning
 
 The data-cleaning stage prepares the processed dataset for machine learning.
 
@@ -139,7 +139,7 @@ Rows near the end of the dataset may not have future targets yet because future 
 
 ---
 
-# ⚙️ Feature Engineering
+# Feature Engineering
 
 Feature engineering is one of the most important parts of the project.
 
@@ -216,7 +216,7 @@ The feature engineering pipeline is designed so that the model only receives inf
 
 ---
 
-# 🗄️ Feature Store
+# Feature Store
 
 The project uses **Feast** as the feature store.
 
@@ -238,7 +238,7 @@ The training pipeline validates the required feature list against the registered
 
 ---
 
-# 🤖 Modeling
+# Modeling
 
 The forecasting problem is treated as a **multi-horizon time-series regression problem**.
 
@@ -262,7 +262,7 @@ XGBoost is also evaluated as a candidate gradient-boosting model.
 
 ---
 
-# 🔍 Model Training
+# Model Training
 
 The model-training pipeline retrieves historical features from Feast and sorts the data chronologically.
 
@@ -288,7 +288,7 @@ The model with the best cross-validated R² is selected for that forecasting hor
 
 ---
 
-# 📏 Model Evaluation
+# Model Evaluation
 
 The final models are evaluated on the unseen chronological test set using:
 
@@ -314,9 +314,10 @@ Measures prediction error while giving greater weight to larger errors.
 
 The model performs best for the next-day forecast. As the forecasting horizon increases, prediction becomes more difficult and performance decreases.
 
+Note: These values are based on the latest documentation run. They may change in the future as the model is retrained through GitHub Actions.
 ---
 
-# 🧪 Model Improvement Experiments
+# Model Improvement Experiments
 
 After establishing the production baseline, additional experiments were performed in an isolated experimentation environment.
 
@@ -359,7 +360,7 @@ Several additional feature groups were tested:
 
 ---
 
-# 🔬 Experiment Findings
+# Experiment Findings
 
 Some approaches produced small improvements on the recent 20% holdout set.
 
@@ -401,7 +402,7 @@ The most promising long-term improvement is expected to come from **collecting m
 
 ---
 
-# 🧠 Model Explainability
+# Model Explainability
 
 The project uses **SHAP (SHapley Additive exPlanations)** to understand which features influence the predictions.
 
@@ -413,7 +414,7 @@ This makes the forecasting system more interpretable and helps identify which hi
 
 ---
 
-# 📈 Exploratory Data Analysis
+# Exploratory Data Analysis
 
 Before model training, Exploratory Data Analysis is performed to understand the structure and behavior of the AQI data.
 
@@ -436,7 +437,7 @@ The analysis helps identify:
 
 ---
 
-# 🖥️ Streamlit Dashboard
+# Streamlit Dashboard
 
 The trained models are integrated into a Streamlit web application.
 
@@ -457,7 +458,7 @@ The dashboard provides an accessible interface for viewing:
 
 ---
 
-# 🔄 Automation & Deployment
+# Automation & Deployment
 
 The project is designed as an automated machine learning pipeline.
 
@@ -497,7 +498,7 @@ This reduces manual intervention and allows the system to continuously work with
 
 ---
 
-# 🛠️ Tools & Technologies
+# Tools & Technologies
 
 | Technology     | Purpose                                  |
 | -------------- | ---------------------------------------- |
@@ -518,7 +519,7 @@ This reduces manual intervention and allows the system to continuously work with
 
 ---
 
-# 📁 Project Structure
+# Project Structure
 
 A simplified view of the project structure is:
 
@@ -623,7 +624,7 @@ The application will then be available locally through the Streamlit URL shown i
 
 ---
 
-# 📌 Limitations
+# Limitations
 
 The main limitation of the current system is the amount of historical data available for training.
 
@@ -633,7 +634,7 @@ The model improvement experiments also showed that simply changing algorithms or
 
 ---
 
-# 🔮 Future Improvements
+# Future Improvements
 
 Potential future improvements include:
 
@@ -650,7 +651,7 @@ Potential future improvements include:
 
 ---
 
-# 🎯 Project Goals
+# Project Goals
 
 The project demonstrates an end-to-end machine learning workflow:
 
@@ -680,7 +681,7 @@ The primary goal is not only to train a machine learning model, but to build a c
 
 ---
 
-# 👨‍💻 Internship Project
+# Internship Project
 
 This project was developed as part of the **10Pearls SHINE Internship Program**.
 
@@ -700,7 +701,7 @@ The project provided practical experience in:
 
 ---
 
-# ⭐ Acknowledgements
+# Acknowledgements
 
 * **10Pearls SHINE Internship Program**
 * **Open-Meteo** for air quality and weather data
